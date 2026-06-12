@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+data/
+logs/*.log
+*.db
+.chrome_profile/
+.DS_Store
